@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #fff0f5; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(255, 182, 193, 0.4);
+    text-align: center;
+    max-width: 450px;
+    width: 100%;
+    /* استخدام Flexbox للتحكم في الترتيب */
+    display: flex;
+    flex-direction: column; 
+}
+
+/* جعل حاوية الصورة تظهر في الترتيب رقم 1 (الأول) */
+.image-container {
+    order: -1; 
+    margin-bottom: 25px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #ffb6c1;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.english-title {
+    font-family: 'Arial', sans-serif;
+    color: #d63384;
+    font-size: 30px;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    color: #666;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.phone {
+    color: #ff1493;
+    font-weight: bold;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+}
+
+.skills-box {
+    text-align: right;
+    background-color: #fff9fb;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px dashed #ffb6c1;
+    margin-bottom: 25px;
+}
+
+.skill-item {
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #444;
+}
+
+.skill-item strong {
+    color: #d63384;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: white;
+    background-color: #ff69b4;
+    padding: 10px 25px;
+    border-radius: 50px;
+    margin: 5px;
+    display: inline-block;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    background-color: #d63384;
+    transform: scale(1.05);
+}
